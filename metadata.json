@@ -1,0 +1,6 @@
+{
+  "name": "Perkalian GASING — Belajar Matematika Anak",
+  "description": "Aplikasi web edukasi matematika interaktif ramah anak untuk belajar perkalian berdasarkan Metode GASING (Gampang, Asyik, Menyenangkan) karya Prof. Yohanes Surya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
